@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>3 Page Fun</title>
+<style>
+body{
+font-family: Arial;
+text-align:center;
+background:#111;
+color:white;
+padding-top:120px;
+}
+
+.page{
+display:none;
+}
+
+button{
+padding:12px 25px;
+font-size:18px;
+background:#ff0055;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+margin-top:20px;
+}
+
+button:hover{
+background:#ff2a70;
+}
+</style>
+</head>
+<body>
+
+<div id="page1" class="page" style="display:block;">
+<h1>Profesor Bhai</h1>
+<button onclick="nextPage(2)">Next</button>
+</div>
+
+<div id="page2" class="page">
+<h1>Aage Dekho</h1>
+<button onclick="nextPage(3)">Next</button>
+</div>
+
+<div id="page3" class="page">
+<h1>Please Dedo Netflix 😭</h1>
+</div>
+
+<script>
+function nextPage(page){
+document.querySelectorAll('.page').forEach(p=>p.style.display='none');
+document.getElementById('page'+page).style.display='block';
+}
+</script>
+
+</body>
+</html>
